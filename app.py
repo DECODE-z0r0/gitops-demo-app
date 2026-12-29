@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello from my GitOps demo! Version 5"
+    return "Hello from my GitOps demo! Version 6"
 
 @app.route("/health")
 def health():
