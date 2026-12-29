@@ -1,0 +1,11 @@
+docker ps
+kind export kubeconfig --name gitops
+kubectl get nodes
+kubectl get pods -n argocd
+kubectl get pods -n demo
+
+
+kubectl -n argocd port-forward svc/argocd-server 9090:443
+
+
+kubectl port-forward svc/demo-app -n demo 8000:80
